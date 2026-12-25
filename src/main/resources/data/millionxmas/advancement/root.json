@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:million_dollar_drone"
+    },
+    "title": "Million Dollar Christmas",
+    "description": "Seven AVEMs. One million dollars. Made by Fishcake #84134",
+    "background": "millionxmas:block/candy_cane_block",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

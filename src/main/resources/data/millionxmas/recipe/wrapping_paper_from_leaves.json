@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:leaves",
+    "#minecraft:leaves",
+    "millionxmas:candy_cane"
+  ],
+  "result": {
+    "id": "millionxmas:wrapping_paper",
+    "count": 4
+  }
+}

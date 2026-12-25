@@ -1,0 +1,108 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "minecraft:husk",
+              "count": 4,
+              "weight": 100
+            },
+            {
+              "type": "minecraft:skeleton",
+              "count": 4,
+              "weight": 80
+            },
+            {
+              "type": "minecraft:creeper",
+              "count": 4,
+              "weight": 40
+            },
+            {
+              "type": "minecraft:witch",
+              "count": 1,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:slime",
+              "count": 4,
+              "weight": 60
+            }
+          ],
+          "creature": [
+            {
+              "type": "minecraft:rabbit",
+              "count": 3,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:chicken",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/sky_color": "#ff9fd0",
+    "minecraft:visual/fog_color": "#ffd6ec",
+    "minecraft:audio/background_music": {
+      "default": {
+        "sound": "millionxmas:music.candy_kingdom",
+        "min_delay": 600,
+        "max_delay": 2400,
+        "replace_current_music": true
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#5b3413"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_medium",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "millionxmas:ore_gumdrop",
+      "millionxmas:ore_peppermint"
+    ],
+    [],
+    [],
+    [
+      "millionxmas:gumdrop_trees_red",
+      "millionxmas:gumdrop_trees_green",
+      "millionxmas:candy_cane_poles"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "temperature": 0.8
+}

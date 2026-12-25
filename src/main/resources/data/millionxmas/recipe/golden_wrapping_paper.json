@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "millionxmas:wrapping_paper",
+    "millionxmas:wrapping_paper",
+    "millionxmas:wrapping_paper",
+    "millionxmas:wrapping_paper",
+    "minecraft:gold_ingot",
+    "millionxmas:star_shard"
+  ],
+  "result": {
+    "id": "millionxmas:golden_wrapping_paper",
+    "count": 4
+  }
+}

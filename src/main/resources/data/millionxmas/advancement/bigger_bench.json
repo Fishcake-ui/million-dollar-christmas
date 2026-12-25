@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:santas_workbench"
+    },
+    "title": "Room To Work",
+    "description": "Grow Santa's Workbench to 4 x 4.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "millionxmas:root"
+}

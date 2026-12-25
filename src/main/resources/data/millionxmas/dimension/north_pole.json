@@ -1,0 +1,11 @@
+{
+  "type": "millionxmas:north_pole",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "millionxmas:north_pole"
+    },
+    "settings": "minecraft:overworld"
+  }
+}

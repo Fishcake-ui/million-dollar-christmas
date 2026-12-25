@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "millionxmas:block/candy_crusher_top",
+    "bottom": "millionxmas:block/candy_crusher_top",
+    "side": "millionxmas:block/candy_crusher_side"
+  }
+}

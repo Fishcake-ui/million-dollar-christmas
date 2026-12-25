@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "millionxmas:dollar_10"
+  ],
+  "result": {
+    "id": "millionxmas:dollar_1",
+    "count": 10
+  }
+}

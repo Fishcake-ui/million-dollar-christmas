@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:candy_cane"
+    },
+    "title": "It Isn't Halloween",
+    "description": "Eat your own candy. Santa noticed.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "millionxmas:root"
+}

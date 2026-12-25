@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "X": "minecraft:compass",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "GGG",
+    "GXG",
+    "PPP"
+  ],
+  "result": {
+    "id": "millionxmas:home_globe"
+  }
+}

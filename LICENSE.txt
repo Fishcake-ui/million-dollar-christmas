@@ -1,0 +1,33 @@
+MILLION DOLLAR CHRISTMAS
+========================
+Copyright (c) 2026 Fishcake #84134. All rights reserved.
+
+A non-profit fan project. It is free and must stay free.
+
+WHO OWNS WHAT
+-------------
+1. Alan Walker's material
+The AVEM drone 3D model, the names "Alan Walker", "World of Walker", "Walkers" and "RX 8", and any music in this mod that is based on Alan Walker's songs belong to Alan Walker and his rights holders. Fishcake uses them with the rights holders' permission. Nothing in this file gives anyone else a right to them.
+
+2. Everything else
+The 3D model of the boss (the walker mech that the game calls RX 8; only the name is Alan Walker's), the code, the textures, the map and the data files: Copyright (c) 2026 Fishcake #84134. All rights reserved.
+
+WHAT YOU MAY DO
+---------------
+- Download the mod and play it, free of charge.
+- Read the source code (and fork the repository on GitHub solely as permitted by GitHub's Terms of Service).
+
+WHAT YOU MAY NOT DO WITHOUT WRITTEN PERMISSION
+----------------------------------------------
+- Sell it or charge for access to it.
+- Upload or redistribute the mod, code, or assets anywhere else.
+- Reuse, modify, or extract the 3D models, textures, or music for other projects.
+
+Permission for Alan Walker's material can only come from Alan Walker's rights holders. Permission for everything else comes from Fishcake.
+
+DISCLAIMERS
+-----------
+This is a fan project. It is not an official Alan Walker or World of Walker release.
+Minecraft is a trademark of Mojang and Microsoft. This mod is not approved by or associated with them.
+
+THE SOFTWARE AND ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS MOD.

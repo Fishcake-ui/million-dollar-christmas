@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "millionxmas:gumdrop_ore"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "millionxmas:blocks/gumdrop_ore"
+}

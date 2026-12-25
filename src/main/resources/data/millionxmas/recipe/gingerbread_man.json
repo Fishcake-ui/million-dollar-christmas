@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "millionxmas:gingerbread_block"
+  },
+  "pattern": [
+    " G ",
+    "GGG",
+    "G G"
+  ],
+  "result": {
+    "id": "millionxmas:gingerbread_man",
+    "count": 3
+  }
+}

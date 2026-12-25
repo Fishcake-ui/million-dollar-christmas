@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "J": "millionxmas:jingle_bell",
+    "T": "millionxmas:star_shard",
+    "C": "millionxmas:coal_stone"
+  },
+  "pattern": [
+    " J ",
+    "JTJ",
+    "CCC"
+  ],
+  "result": {
+    "id": "millionxmas:krampus_bell"
+  }
+}

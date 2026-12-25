@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:santas_workbench"
+    },
+    "title": "Six By Six",
+    "description": "Grow Santa's Workbench all the way to 6 x 6.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "millionxmas:bigger_bench"
+}

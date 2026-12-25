@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:krampus_horn"
+    },
+    "title": "Naughty List: Cleared",
+    "description": "Defeat RX 8 in the Coal Realm.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "millionxmas:root"
+}

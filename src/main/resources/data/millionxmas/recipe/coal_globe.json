@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "X": "millionxmas:nutcracker_toy",
+    "P": "#minecraft:planks",
+    "$": "millionxmas:dollar_10000"
+  },
+  "pattern": [
+    "GGG",
+    "GXG",
+    "P$P"
+  ],
+  "result": {
+    "id": "millionxmas:coal_globe"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:flint",
+    "C": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "III",
+    "IFI",
+    "CCC"
+  ],
+  "result": {
+    "id": "millionxmas:candy_crusher"
+  }
+}

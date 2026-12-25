@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "C": "millionxmas:candy_cane"
+  },
+  "pattern": [
+    "PP",
+    "SC"
+  ],
+  "result": {
+    "id": "millionxmas:wooden_toy"
+  }
+}

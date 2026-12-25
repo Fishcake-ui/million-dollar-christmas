@@ -1,0 +1,11 @@
+{
+  "type": "millionxmas:candy_kingdom",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "millionxmas:candy_kingdom"
+    },
+    "settings": "millionxmas:candy_kingdom"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "millionxmas:item/drone_base",
+  "textures": {
+    "p": "millionxmas:item/drone_palette_3",
+    "particle": "millionxmas:item/drone_palette_3"
+  }
+}

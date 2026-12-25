@@ -1,0 +1,58 @@
+{
+  "music.opening_theme": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/opening_theme",
+        "stream": true
+      }
+    ]
+  },
+  "music.main_theme": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/main_theme",
+        "stream": true
+      }
+    ]
+  },
+  "music.hub_quiet": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/hub_quiet",
+        "stream": true
+      }
+    ]
+  },
+  "music.north_pole": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/north_pole",
+        "stream": true
+      }
+    ]
+  },
+  "music.candy_kingdom": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/candy_kingdom",
+        "stream": true
+      }
+    ]
+  },
+  "music.coal_realm": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/coal_realm",
+        "stream": true
+      }
+    ]
+  },
+  "music.krampus": {
+    "sounds": [
+      {
+        "name": "millionxmas:music/krampus",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "T": "millionxmas:star_shard",
+    "S": "minecraft:snow_block"
+  },
+  "pattern": [
+    " G ",
+    "GTG",
+    "SSS"
+  ],
+  "result": {
+    "id": "millionxmas:snow_globe_toy"
+  }
+}

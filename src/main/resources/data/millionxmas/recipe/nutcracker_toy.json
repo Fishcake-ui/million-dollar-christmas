@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "U": "millionxmas:gumdrop",
+    "J": "millionxmas:jingle_bell",
+    "G": "millionxmas:gingerbread_man"
+  },
+  "pattern": [
+    " U ",
+    "JGJ",
+    " G "
+  ],
+  "result": {
+    "id": "millionxmas:nutcracker_toy"
+  }
+}

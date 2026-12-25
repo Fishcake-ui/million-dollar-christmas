@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "millionxmas:block/gumdrop_block_green"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "millionxmas:block/gift_wrapper_top",
+    "bottom": "millionxmas:block/gift_wrapper_top",
+    "side": "millionxmas:block/gift_wrapper_side"
+  }
+}

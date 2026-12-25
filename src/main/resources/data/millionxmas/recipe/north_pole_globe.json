@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "S": "minecraft:snowball",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "GGG",
+    "GSG",
+    "PPP"
+  ],
+  "result": {
+    "id": "millionxmas:north_pole_globe"
+  }
+}

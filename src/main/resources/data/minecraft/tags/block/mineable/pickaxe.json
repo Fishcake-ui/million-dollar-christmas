@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "millionxmas:candy_cane_block",
+    "millionxmas:peppermint_ore",
+    "millionxmas:gumdrop_ore",
+    "millionxmas:coal_stone",
+    "millionxmas:star_ore",
+    "millionxmas:chocolate_block",
+    "millionxmas:gingerbread_block",
+    "millionxmas:candy_crusher",
+    "millionxmas:gift_wrapper",
+    "millionxmas:santas_mailbox",
+    "millionxmas:elf_bank",
+    "millionxmas:north_pole_globe",
+    "millionxmas:candy_globe",
+    "millionxmas:coal_globe",
+    "millionxmas:home_globe"
+  ]
+}

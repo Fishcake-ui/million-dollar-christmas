@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:chest",
+    "X": "millionxmas:candy_cane"
+  },
+  "pattern": [
+    "III",
+    "ICI",
+    "IXI"
+  ],
+  "result": {
+    "id": "millionxmas:santas_mailbox"
+  }
+}

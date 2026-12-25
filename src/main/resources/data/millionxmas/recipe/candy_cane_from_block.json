@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "millionxmas:candy_cane_block"
+  ],
+  "result": {
+    "id": "millionxmas:candy_cane",
+    "count": 2
+  }
+}

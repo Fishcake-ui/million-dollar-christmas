@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:hundred_thousand_dollar_drone"
+    },
+    "title": "Follow The Star",
+    "description": "Build the $100,000 North Star AVEM.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "millionxmas:hundred_thousand_dollar_drone"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "millionxmas:ten_thousand_dollar_drone"
+}

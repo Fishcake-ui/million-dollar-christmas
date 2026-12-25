@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "millionxmas:thousand_dollar_drone"
+    },
+    "title": "Fresh From The Oven",
+    "description": "Build the $1,000 Gingerbread AVEM.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "millionxmas:thousand_dollar_drone"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "millionxmas:hundred_dollar_drone"
+}

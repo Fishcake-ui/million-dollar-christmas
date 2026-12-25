@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "#minecraft:wool",
+    "T": "minecraft:crafting_table",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "WWW",
+    "PTP",
+    "PPP"
+  ],
+  "result": {
+    "id": "millionxmas:gift_wrapper"
+  }
+}

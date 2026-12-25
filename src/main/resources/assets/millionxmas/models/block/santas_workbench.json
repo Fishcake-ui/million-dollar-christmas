@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "millionxmas:block/santas_workbench_top",
+    "bottom": "millionxmas:block/santas_workbench_bottom",
+    "side": "millionxmas:block/santas_workbench_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "millionxmas:dollar_1",
+    "millionxmas:dollar_10",
+    "millionxmas:dollar_100",
+    "millionxmas:dollar_1000",
+    "millionxmas:dollar_10000",
+    "millionxmas:dollar_100000",
+    "millionxmas:dollar_1000000"
+  ]
+}

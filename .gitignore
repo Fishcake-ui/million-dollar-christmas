@@ -1,0 +1,7 @@
+# Folders the build makes. They are not source.
+build/
+.gradle/
+run/
+installer/payload.zip
+*.exe
+__pycache__/

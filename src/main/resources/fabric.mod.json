@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "millionxmas",
+  "version": "${version}",
+  "name": "Million Dollar Christmas",
+  "description": "Seven Christmas AVEMs from 1 dollar to 1,000,000 dollars: a laser gun in your hand and a wingman at your side. A workbench that grows, the walker mech boss RX 8, four machines, three dimensions, an original soundtrack, custom achievements and a Snow Globe hub map. Made by Fishcake #84134. Special thanks: Alan Walker and all the Walkers.",
+  "authors": ["Fishcake #84134"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/millionxmas/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fishcake.millionxmas.MillionXmas"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

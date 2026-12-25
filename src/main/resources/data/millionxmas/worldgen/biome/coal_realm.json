@@ -1,0 +1,92 @@
+{
+  "attributes": {
+    "minecraft:audio/ambient_sounds": {
+      "additions": {
+        "sound": "minecraft:ambient.soul_sand_valley.additions",
+        "tick_chance": 0.0111
+      },
+      "loop": "minecraft:ambient.soul_sand_valley.loop",
+      "mood": {
+        "block_search_extent": 8,
+        "offset": 2.0,
+        "sound": "minecraft:ambient.soul_sand_valley.mood",
+        "tick_delay": 6000
+      }
+    },
+    "minecraft:audio/background_music": {
+      "default": {
+        "sound": "millionxmas:music.coal_realm",
+        "min_delay": 600,
+        "max_delay": 2400,
+        "replace_current_music": true
+      }
+    },
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "minecraft:wither_skeleton",
+              "count": 4,
+              "weight": 60
+            },
+            {
+              "type": "minecraft:blaze",
+              "count": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:magma_cube",
+              "count": 3,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:skeleton",
+              "count": 4,
+              "weight": 40
+            }
+          ],
+          "creature": []
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": {
+      "argument": [
+        {
+          "particle": {
+            "type": "minecraft:ash"
+          },
+          "probability": 0.00625
+        }
+      ],
+      "modifier": "append"
+    },
+    "minecraft:visual/fog_color": "#2a1416"
+  },
+  "carvers": "minecraft:nether_cave",
+  "downfall": 0.0,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "millionxmas:ore_star",
+      "millionxmas:ore_ember",
+      "millionxmas:ore_coal_vein"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": false,
+  "temperature": 2.0
+}

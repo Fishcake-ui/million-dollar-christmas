@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "millionxmas:candy_cane",
+    "millionxmas:peppermint",
+    "millionxmas:gingerbread_man",
+    "millionxmas:gumdrop",
+    "millionxmas:star_shard"
+  ],
+  "result": {
+    "id": "millionxmas:christmas_spirit"
+  }
+}
