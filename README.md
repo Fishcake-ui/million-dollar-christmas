@@ -1,4 +1,6 @@
 ```
+Disclaimer: AI Was used in the making of this. Please No Hate. It Was used to make the .exe file, 4 songs and generation of the achievements. The Idea, Build and design were made by me. im not here to start an AI war 
+
 MILLION DOLLAR CHRISTMAS  (source code, version 1.2.0, the AVEM edition)
 ========================================================================
 Everything needed to change and rebuild the mod. Made by Fishcake #84134.
