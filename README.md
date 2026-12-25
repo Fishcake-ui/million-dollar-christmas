@@ -45,11 +45,5 @@ Needs Java 25 and Gradle 9.9.4 (Fabric Loom 1.20.2 is downloaded by Gradle).
     gradle build
 The mod file appears in build/libs/million-dollar-christmas-1.2.0.jar
 
-SELF TEST
----------
-    MILLIONXMAS_SELFTEST=1 MILLIONXMAS_EXIT=1 gradle runServer
-(with run/eula.txt set to eula=true and level-type=millionxmas\:snow_globe in run/server.properties)
-It prints 182 PASS or FAIL lines to the log.
-
 Versions used: Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1.
 ```
